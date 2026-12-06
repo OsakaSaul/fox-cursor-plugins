@@ -1,0 +1,31 @@
+{
+  "name": "founder-launch-checklist",
+  "version": "1.0.0",
+  "description": "Plan a product launch from data: where to launch (a live list of directories with price model and review wait), the best hour for a Show HN post, and whether AI assistants can read your page. Numbers with dates.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "launch",
+    "show-hn",
+    "founders",
+    "directories",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Founder Launch Checklist",
+    "shortDescription": "Plan a product launch from data: where to launch (a live list of directories with price model and review wait), the best",
+    "longDescription": "Plan a product launch from data: where to launch (a live list of directories with price model and review wait), the best hour for a Show HN post, and whether AI assistants can read your page. Numbers with dates.",
+    "developerName": "Fox family",
+    "category": "Developer workflow",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

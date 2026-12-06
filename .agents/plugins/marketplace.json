@@ -113,6 +113,150 @@
       "category": "Developer workflow"
     },
     {
+      "name": "procurement-vendor-onboarding",
+      "source": {
+        "source": "local",
+        "path": "./plugins/procurement-vendor-onboarding"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "accounts-payable-invoice-check",
+      "source": {
+        "source": "local",
+        "path": "./plugins/accounts-payable-invoice-check"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "grant-maker-nonprofit-diligence",
+      "source": {
+        "source": "local",
+        "path": "./plugins/grant-maker-nonprofit-diligence"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "government-bidder-vetting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/government-bidder-vetting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "recruiter-layoff-leads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/recruiter-layoff-leads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "sales-new-raise-prospecting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sales-new-raise-prospecting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "investor-diligence-checklist",
+      "source": {
+        "source": "local",
+        "path": "./plugins/investor-diligence-checklist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "journalist-claim-check",
+      "source": {
+        "source": "local",
+        "path": "./plugins/journalist-claim-check"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "developer-dependency-health",
+      "source": {
+        "source": "local",
+        "path": "./plugins/developer-dependency-health"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer workflow"
+    },
+    {
+      "name": "founder-launch-checklist",
+      "source": {
+        "source": "local",
+        "path": "./plugins/founder-launch-checklist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer workflow"
+    },
+    {
+      "name": "seo-agent-readiness",
+      "source": {
+        "source": "local",
+        "path": "./plugins/seo-agent-readiness"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer workflow"
+    },
+    {
+      "name": "changelog-from-commits",
+      "source": {
+        "source": "local",
+        "path": "./plugins/changelog-from-commits"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer workflow"
+    },
+    {
       "name": "fox-family",
       "source": {
         "source": "local",

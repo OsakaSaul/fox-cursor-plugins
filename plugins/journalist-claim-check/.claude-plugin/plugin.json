@@ -1,0 +1,19 @@
+{
+  "name": "journalist-claim-check",
+  "description": "Check a claim before you publish it: a person's credentials, a company's filings, and what was said about it, each with its source. Gives the sources and the gaps, never a ruling on whether the claim is true.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://mentionfox.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "journalism",
+    "fact-checking",
+    "claims",
+    "sources",
+    "mcp"
+  ]
+}

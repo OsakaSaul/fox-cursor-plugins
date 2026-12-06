@@ -1,0 +1,31 @@
+{
+  "name": "accounts-payable-invoice-check",
+  "version": "1.0.0",
+  "description": "Before you pay an invoice from a payee you have not paid before, see what public records are filed under the exact name on it. Checks names, not bank details. Free tools; links on every fact.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "accounts-payable",
+    "invoice",
+    "payee-check",
+    "public-records",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Accounts Payable Invoice Check",
+    "shortDescription": "Before you pay an invoice from a payee you have not paid before, see what public records are filed under the exact name ",
+    "longDescription": "Before you pay an invoice from a payee you have not paid before, see what public records are filed under the exact name on it. Checks names, not bank details. Free tools; links on every fact.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

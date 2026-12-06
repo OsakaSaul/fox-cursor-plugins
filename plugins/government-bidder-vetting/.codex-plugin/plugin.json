@@ -1,0 +1,31 @@
+{
+  "name": "government-bidder-vetting",
+  "version": "1.0.0",
+  "description": "Vet a federal contractor or a teaming partner from the official award records: identifiers, awards, and what could not be checked. Handles the two-step job the check runs as. Links on every fact.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "government-contracting",
+    "federal-contractor",
+    "teaming",
+    "due-diligence",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Government Bidder Vetting",
+    "shortDescription": "Vet a federal contractor or a teaming partner from the official award records: identifiers, awards, and what could not b",
+    "longDescription": "Vet a federal contractor or a teaming partner from the official award records: identifiers, awards, and what could not be checked. Handles the two-step job the check runs as. Links on every fact.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "procurement-vendor-onboarding",
+  "version": "1.0.0",
+  "description": "Run a new-vendor onboarding check end to end: identity, private raises, layoff notices and five dated warning checks, then a one-page file note that lists what was checked and what was not. Every fact has its link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    },
+    "foxapis": {
+      "httpUrl": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer $FOXAPIS_API_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=gemini_cli&utm_medium=listing",
+      "envVar": "FOXAPIS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

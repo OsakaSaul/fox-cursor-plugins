@@ -1,0 +1,31 @@
+{
+  "name": "sales-new-raise-prospecting",
+  "version": "1.0.0",
+  "description": "Find companies that just filed a first private raise in a state or industry, with the amount filed and the filing's link, as a prospect list. No contact details are invented.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "prospecting",
+    "funding",
+    "form-d",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Sales New Raise Prospecting",
+    "shortDescription": "Find companies that just filed a first private raise in a state or industry, with the amount filed and the filing's link",
+    "longDescription": "Find companies that just filed a first private raise in a state or industry, with the amount filed and the filing's link, as a prospect list. No contact details are invented.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "grant-maker-nonprofit-diligence",
+  "description": "Check a grant applicant's nonprofit status against IRS records: exemption, the revocation list, the latest return, and whether the figures in the application match. Links on every fact; no verdict.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "grants",
+    "nonprofit",
+    "due-diligence",
+    "irs",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "FOXAPIS_API_KEY": {
+        "type": "string",
+        "title": "FoxAPIs API key",
+        "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=cursor_marketplace&utm_medium=listing"
+      }
+    }
+  }
+}

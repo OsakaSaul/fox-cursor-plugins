@@ -1,0 +1,28 @@
+{
+  "name": "changelog-from-commits",
+  "description": "Turn commits into user-facing changelog drafts: pick the user-visible changes, write one short line each, and send them as drafts for your approval. Nothing is published by the plugin. Needs a FoxPlug agent key.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://foxplug.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "commits",
+    "drafts",
+    "mcp"
+  ],
+  "userConfig": {
+    "FOXPLUG_AGENT_KEY": {
+      "type": "string",
+      "title": "FoxPlug agent key",
+      "description": "Starts with fpk_. Make one in FoxPlug: Settings, Your code, Make an agent key. It is shown once.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

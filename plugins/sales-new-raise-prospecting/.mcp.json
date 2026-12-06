@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "foxapis-free": {
+      "type": "http",
+      "url": "https://foxapis.com/mcp/free"
+    },
+    "foxapis": {
+      "type": "http",
+      "url": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer ${user_config.FOXAPIS_API_KEY}"
+      }
+    }
+  }
+}

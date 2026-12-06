@@ -1,0 +1,22 @@
+{
+  "name": "grant-maker-nonprofit-diligence",
+  "version": "1.0.0",
+  "description": "Check a grant applicant's nonprofit status against IRS records: exemption, the revocation list, the latest return, and whether the figures in the application match. Links on every fact; no verdict.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis": {
+      "httpUrl": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer $FOXAPIS_API_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=gemini_cli&utm_medium=listing",
+      "envVar": "FOXAPIS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

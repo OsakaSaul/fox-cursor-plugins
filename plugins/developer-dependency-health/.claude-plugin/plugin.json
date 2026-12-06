@@ -1,0 +1,28 @@
+{
+  "name": "developer-dependency-health",
+  "description": "Audit the dependencies in a project file: for each chosen package when it last shipped, its release cadence, and a model's licence. Dated, with links. Says 'not tracked' where it cannot tell; never calls a package dead or safe.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://foxapis.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "dependencies",
+    "audit",
+    "releases",
+    "maintenance",
+    "mcp"
+  ],
+  "userConfig": {
+    "FOXAPIS_API_KEY": {
+      "type": "string",
+      "title": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=claude_code_marketplace&utm_medium=listing",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

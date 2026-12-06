@@ -1,0 +1,31 @@
+{
+  "name": "recruiter-layoff-leads",
+  "version": "1.0.0",
+  "description": "Find employers with recent state layoff notices in a state, with the date, headcount and the notice's link, so a recruiter knows where talent may be available. Employers only: no names of people.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "recruiting",
+    "layoffs",
+    "talent-pools",
+    "warn-notices",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Recruiter Layoff Leads",
+    "shortDescription": "Find employers with recent state layoff notices in a state, with the date, headcount and the notice's link, so a recruit",
+    "longDescription": "Find employers with recent state layoff notices in a state, with the date, headcount and the notice's link, so a recruiter knows where talent may be available. Employers only: no names of people.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

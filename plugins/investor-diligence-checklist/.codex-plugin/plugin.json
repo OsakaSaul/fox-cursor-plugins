@@ -1,0 +1,31 @@
+{
+  "name": "investor-diligence-checklist",
+  "version": "1.0.0",
+  "description": "A diligence checklist for a founder about to take money, or for an investor checking a founder: filings, claimed firm and board seats, claims in a bio. Each line carries its record link or says not checked.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "investor",
+    "founder",
+    "diligence",
+    "checklist",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Investor Diligence Checklist",
+    "shortDescription": "A diligence checklist for a founder about to take money, or for an investor checking a founder: filings, claimed firm an",
+    "longDescription": "A diligence checklist for a founder about to take money, or for an investor checking a founder: filings, claimed firm and board seats, claims in a bio. Each line carries its record link or says not checked.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

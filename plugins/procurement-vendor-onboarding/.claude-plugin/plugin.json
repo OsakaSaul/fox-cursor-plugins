@@ -1,0 +1,28 @@
+{
+  "name": "procurement-vendor-onboarding",
+  "description": "Run a new-vendor onboarding check end to end: identity, private raises, layoff notices and five dated warning checks, then a one-page file note that lists what was checked and what was not. Every fact has its link.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://foxapis.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "procurement",
+    "vendor-onboarding",
+    "due-diligence",
+    "public-records",
+    "mcp"
+  ],
+  "userConfig": {
+    "FOXAPIS_API_KEY": {
+      "type": "string",
+      "title": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=claude_code_marketplace&utm_medium=listing",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "journalist-claim-check",
+  "version": "1.0.0",
+  "description": "Check a claim before you publish it: a person's credentials, a company's filings, and what was said about it, each with its source. Gives the sources and the gaps, never a ruling on whether the claim is true.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    },
+    "foxapis-connect": {
+      "httpUrl": "https://foxapis.com/mcp/connect"
+    },
+    "mentionfox": {
+      "httpUrl": "https://mentionfox.com/mcp"
+    }
+  }
+}

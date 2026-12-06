@@ -1,0 +1,25 @@
+{
+  "name": "sales-new-raise-prospecting",
+  "version": "1.0.0",
+  "description": "Find companies that just filed a first private raise in a state or industry, with the amount filed and the filing's link, as a prospect list. No contact details are invented.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    },
+    "foxapis": {
+      "httpUrl": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer $FOXAPIS_API_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=gemini_cli&utm_medium=listing",
+      "envVar": "FOXAPIS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

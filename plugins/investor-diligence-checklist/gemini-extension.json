@@ -1,0 +1,14 @@
+{
+  "name": "investor-diligence-checklist",
+  "version": "1.0.0",
+  "description": "A diligence checklist for a founder about to take money, or for an investor checking a founder: filings, claimed firm and board seats, claims in a bio. Each line carries its record link or says not checked.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    },
+    "foxapis-connect": {
+      "httpUrl": "https://foxapis.com/mcp/connect"
+    }
+  }
+}

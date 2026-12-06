@@ -1,0 +1,31 @@
+{
+  "name": "journalist-claim-check",
+  "version": "1.0.0",
+  "description": "Check a claim before you publish it: a person's credentials, a company's filings, and what was said about it, each with its source. Gives the sources and the gaps, never a ruling on whether the claim is true.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://mentionfox.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://mentionfox.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "journalism",
+    "fact-checking",
+    "claims",
+    "sources",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Journalist Claim Check",
+    "shortDescription": "Check a claim before you publish it: a person's credentials, a company's filings, and what was said about it, each with ",
+    "longDescription": "Check a claim before you publish it: a person's credentials, a company's filings, and what was said about it, each with its source. Gives the sources and the gaps, never a ruling on whether the claim is true.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://mentionfox.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

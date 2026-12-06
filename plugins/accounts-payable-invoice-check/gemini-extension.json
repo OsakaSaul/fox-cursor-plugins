@@ -1,0 +1,11 @@
+{
+  "name": "accounts-payable-invoice-check",
+  "version": "1.0.0",
+  "description": "Before you pay an invoice from a payee you have not paid before, see what public records are filed under the exact name on it. Checks names, not bank details. Free tools; links on every fact.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    }
+  }
+}
