@@ -1,0 +1,28 @@
+{
+  "name": "foxapis-nonprofit-and-contractor-vetting",
+  "description": "Check a US nonprofit before you donate or partner, and a US federal contractor before you bid, team or buy: status, filed figures, awards and flags, every fact with its record link.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://foxapis.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "nonprofit",
+    "federal-contractor",
+    "due-diligence",
+    "public-records",
+    "mcp"
+  ],
+  "userConfig": {
+    "FOXAPIS_API_KEY": {
+      "type": "string",
+      "title": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=claude_code_marketplace&utm_medium=listing",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

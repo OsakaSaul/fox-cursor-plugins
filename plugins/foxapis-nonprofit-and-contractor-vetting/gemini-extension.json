@@ -1,0 +1,22 @@
+{
+  "name": "foxapis-nonprofit-and-contractor-vetting",
+  "version": "1.0.0",
+  "description": "Check a US nonprofit before you donate or partner, and a US federal contractor before you bid, team or buy: status, filed figures, awards and flags, every fact with its record link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis": {
+      "httpUrl": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer $FOXAPIS_API_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=gemini_cli&utm_medium=listing",
+      "envVar": "FOXAPIS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

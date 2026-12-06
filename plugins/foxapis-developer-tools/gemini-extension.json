@@ -1,0 +1,25 @@
+{
+  "name": "foxapis-developer-tools",
+  "version": "1.0.0",
+  "description": "Check a dependency before you adopt it: when a developer tool last shipped, a repository's release cadence and gaps, a model's licence and last update. Dated, with links.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    },
+    "foxapis": {
+      "httpUrl": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer $FOXAPIS_API_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=gemini_cli&utm_medium=listing",
+      "envVar": "FOXAPIS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

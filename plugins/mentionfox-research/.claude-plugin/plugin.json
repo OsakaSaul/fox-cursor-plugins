@@ -1,0 +1,19 @@
+{
+  "name": "mentionfox-research",
+  "description": "Cited research on people and companies from your editor: one-page briefs, credential checks, buyers with a filed reason to buy, and mention scans. Every claim has its source. Sign in to MentionFox.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://mentionfox.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "due-diligence",
+    "sales",
+    "mentions",
+    "mcp"
+  ]
+}

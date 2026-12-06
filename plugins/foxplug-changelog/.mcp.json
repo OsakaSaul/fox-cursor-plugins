@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "foxplug": {
+      "type": "http",
+      "url": "https://foxplug.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.FOXPLUG_AGENT_KEY}"
+      }
+    }
+  }
+}

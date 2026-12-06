@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "foxapis-free": {
+      "type": "http",
+      "url": "https://foxapis.com/mcp/free"
+    }
+  }
+}

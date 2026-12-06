@@ -1,0 +1,31 @@
+{
+  "name": "foxplug-changelog",
+  "version": "1.0.0",
+  "description": "Turn what you ship into drafts: record a work session, list your drafts, and draft changelog entries from commits. Everything is a draft until you approve it; nothing posts by itself. Needs a FoxPlug agent key.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxplug.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxplug.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "build-in-public",
+    "drafts",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "FoxPlug Changelog",
+    "shortDescription": "Turn what you ship into drafts: record a work session, list your drafts, and draft changelog entries from commits",
+    "longDescription": "Turn what you ship into drafts: record a work session, list your drafts, and draft changelog entries from commits. Everything is a draft until you approve it; nothing posts by itself. Needs a FoxPlug agent key.",
+    "developerName": "Fox family",
+    "category": "Developer workflow",
+    "websiteURL": "https://foxplug.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

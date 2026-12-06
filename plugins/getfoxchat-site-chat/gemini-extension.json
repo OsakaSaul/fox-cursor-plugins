@@ -1,0 +1,6 @@
+{
+  "name": "getfoxchat-site-chat",
+  "version": "1.0.0",
+  "description": "Add the GetFoxChat chat to a website: it reads the site's own pages and answers visitor questions with the source attached. This plugin guides the install; no keys, no MCP server.",
+  "contextFileName": "GEMINI.md"
+}

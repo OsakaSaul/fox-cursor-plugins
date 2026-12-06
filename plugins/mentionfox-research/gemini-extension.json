@@ -1,0 +1,11 @@
+{
+  "name": "mentionfox-research",
+  "version": "1.0.0",
+  "description": "Cited research on people and companies from your editor: one-page briefs, credential checks, buyers with a filed reason to buy, and mention scans. Every claim has its source. Sign in to MentionFox.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "mentionfox": {
+      "httpUrl": "https://mentionfox.com/mcp"
+    }
+  }
+}

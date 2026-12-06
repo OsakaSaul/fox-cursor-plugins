@@ -1,0 +1,28 @@
+{
+  "name": "fox-family",
+  "description": "The best checks from the Fox family in one install: a business name, a vendor, a nonprofit, a bio's claims and a meeting brief, each with dated records and links. Free tools need no key. No score, no verdict.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://foxapis.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "fox-family",
+    "due-diligence",
+    "public-records",
+    "research",
+    "mcp"
+  ],
+  "userConfig": {
+    "FOXAPIS_API_KEY": {
+      "type": "string",
+      "title": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=claude_code_marketplace&utm_medium=listing",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

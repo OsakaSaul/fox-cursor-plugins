@@ -1,0 +1,31 @@
+{
+  "name": "fox-family",
+  "version": "1.0.0",
+  "description": "The best checks from the Fox family in one install: a business name, a vendor, a nonprofit, a bio's claims and a meeting brief, each with dated records and links. Free tools need no key. No score, no verdict.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    },
+    "foxapis": {
+      "httpUrl": "https://foxapis.com/mcp/data",
+      "headers": {
+        "Authorization": "Bearer $FOXAPIS_API_KEY"
+      }
+    },
+    "foxapis-connect": {
+      "httpUrl": "https://foxapis.com/mcp/connect"
+    },
+    "mentionfox": {
+      "httpUrl": "https://mentionfox.com/mcp"
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=gemini_cli&utm_medium=listing",
+      "envVar": "FOXAPIS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

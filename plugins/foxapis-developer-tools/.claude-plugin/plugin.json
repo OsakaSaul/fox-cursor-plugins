@@ -1,0 +1,28 @@
+{
+  "name": "foxapis-developer-tools",
+  "description": "Check a dependency before you adopt it: when a developer tool last shipped, a repository's release cadence and gaps, a model's licence and last update. Dated, with links.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "homepage": "https://foxapis.com/?utm_source=claude_code_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "dependencies",
+    "releases",
+    "still-shipping",
+    "developer-tools",
+    "mcp"
+  ],
+  "userConfig": {
+    "FOXAPIS_API_KEY": {
+      "type": "string",
+      "title": "FoxAPIs API key",
+      "description": "Only for the data server. The free server needs no key. Get a free key (no card): https://foxapis.com/trial/?utm_source=claude_code_marketplace&utm_medium=listing",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

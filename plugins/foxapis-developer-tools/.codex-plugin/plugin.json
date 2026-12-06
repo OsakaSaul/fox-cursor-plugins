@@ -1,0 +1,31 @@
+{
+  "name": "foxapis-developer-tools",
+  "version": "1.0.0",
+  "description": "Check a dependency before you adopt it: when a developer tool last shipped, a repository's release cadence and gaps, a model's licence and last update. Dated, with links.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "dependencies",
+    "releases",
+    "still-shipping",
+    "developer-tools",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "FoxAPIs Developer Tools",
+    "shortDescription": "Check a dependency before you adopt it: when a developer tool last shipped, a repository's release cadence and gaps, a m",
+    "longDescription": "Check a dependency before you adopt it: when a developer tool last shipped, a repository's release cadence and gaps, a model's licence and last update. Dated, with links.",
+    "developerName": "Fox family",
+    "category": "Developer workflow",
+    "websiteURL": "https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

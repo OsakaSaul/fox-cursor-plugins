@@ -15,9 +15,14 @@ Checks and workflows for your editor's agent, in one repository (a multi-plugin 
 | getfoxchat-site-chat | Add the GetFoxChat chat to a website: it reads the site's own pages and answers visitor questions with the source attached. This plugin guides the install; no keys, no MCP server. |
 | fox-family | The best checks from the Fox family in one install: a business name, a vendor, a nonprofit, a bio's claims and a meeting brief, each with dated records and links. Free tools need no key. No score, no verdict. |
 
-## Install
+## Install by store
 
-Add this repository from the editor's plugin panel, or copy one folder from plugins/ into your local plugins folder.
+- Cursor: add this repository from the plugin panel, or /add-plugin fox-family
+- Claude Code: /plugin marketplace add OsakaSaul/fox-cursor-plugins , then /plugin install fox-family@fox-plugins
+- GitHub Copilot CLI: copilot plugin marketplace add OsakaSaul/fox-cursor-plugins , then copilot plugin install fox-family@fox-plugins
+- Codex: codex plugin marketplace add OsakaSaul/fox-cursor-plugins (reads .agents/plugins/marketplace.json)
+- Gemini CLI: gemini extensions install https://github.com/OsakaSaul/fox-cursor-plugins (the fox-family bundle)
+- Cline and other MCP clients: llms-install.md
 
 ## Keys
 

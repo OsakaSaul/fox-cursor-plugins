@@ -1,0 +1,11 @@
+{
+  "name": "foxapis-people-and-investor-vetting",
+  "version": "1.0.0",
+  "description": "Check a bio's claims against public registers, an investor's filings before you take money, or a creator's public reach before you sponsor. Sign-in server; every fact with its record link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-connect": {
+      "httpUrl": "https://foxapis.com/mcp/connect"
+    }
+  }
+}

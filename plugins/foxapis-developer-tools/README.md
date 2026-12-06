@@ -6,6 +6,17 @@ Check a dependency before you adopt it: when a developer tool last shipped, a re
 
 In the editor's plugin panel add this repository (https://github.com/OsakaSaul/fox-cursor-plugins) and pick foxapis-developer-tools, or copy the folder plugins/foxapis-developer-tools into your local plugins folder.
 
+## Install by store
+
+- Cursor Marketplace: /add-plugin foxapis-developer-tools
+- Claude Code: /plugin marketplace add OsakaSaul/fox-cursor-plugins , then /plugin install foxapis-developer-tools@fox-plugins
+- GitHub Copilot CLI: copilot plugin marketplace add OsakaSaul/fox-cursor-plugins , then copilot plugin install foxapis-developer-tools@fox-plugins
+- Codex: codex plugin marketplace add OsakaSaul/fox-cursor-plugins , then pick foxapis-developer-tools
+- Gemini CLI: gemini extensions install https://github.com/OsakaSaul/fox-cursor-plugins (installs the fox-family bundle); one plugin: copy plugins/foxapis-developer-tools and run gemini extensions install on that folder
+- Cline and others: see llms-install.md in the repository root
+
+Links: Cursor https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing , Claude Code https://foxapis.com/?utm_source=claude_code_marketplace&utm_medium=listing , Codex https://foxapis.com/?utm_source=codex_plugins&utm_medium=listing , Copilot https://foxapis.com/?utm_source=copilot_plugins&utm_medium=listing , Gemini CLI https://foxapis.com/?utm_source=gemini_cli&utm_medium=listing
+
 ## What is inside
 
 - 3 skills: check-dependency-before-adopting, check-api-still-shipping, check-model-card

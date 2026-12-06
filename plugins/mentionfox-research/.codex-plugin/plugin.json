@@ -1,0 +1,31 @@
+{
+  "name": "mentionfox-research",
+  "version": "1.0.0",
+  "description": "Cited research on people and companies from your editor: one-page briefs, credential checks, buyers with a filed reason to buy, and mention scans. Every claim has its source. Sign in to MentionFox.",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://mentionfox.com/?utm_source=codex_plugins&utm_medium=listing"
+  },
+  "homepage": "https://mentionfox.com/?utm_source=codex_plugins&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "due-diligence",
+    "sales",
+    "mentions",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "MentionFox Research",
+    "shortDescription": "Cited research on people and companies from your editor: one-page briefs, credential checks, buyers with a filed reason ",
+    "longDescription": "Cited research on people and companies from your editor: one-page briefs, credential checks, buyers with a filed reason to buy, and mention scans. Every claim has its source. Sign in to MentionFox.",
+    "developerName": "Fox family",
+    "category": "Research and due diligence",
+    "websiteURL": "https://mentionfox.com/?utm_source=codex_plugins&utm_medium=listing",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mentionfox": {
+      "type": "http",
+      "url": "https://mentionfox.com/mcp"
+    }
+  }
+}

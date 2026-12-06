@@ -1,0 +1,11 @@
+{
+  "name": "counterparty-check",
+  "version": "1.0.0",
+  "description": "Before you pay or partner with a business: see the public records filed under its name, each with its link. No score, no verdict, and a search that did not run says not checked. Free tools, no key. Open source.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxapis-free": {
+      "httpUrl": "https://foxapis.com/mcp/free"
+    }
+  }
+}

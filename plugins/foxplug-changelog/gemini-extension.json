@@ -1,0 +1,22 @@
+{
+  "name": "foxplug-changelog",
+  "version": "1.0.0",
+  "description": "Turn what you ship into drafts: record a work session, list your drafts, and draft changelog entries from commits. Everything is a draft until you approve it; nothing posts by itself. Needs a FoxPlug agent key.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "foxplug": {
+      "httpUrl": "https://foxplug.com/mcp",
+      "headers": {
+        "Authorization": "Bearer $FOXPLUG_AGENT_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "FoxPlug agent key",
+      "description": "Starts with fpk_. Make one in FoxPlug: Settings, Your code, Make an agent key. It is shown once.",
+      "envVar": "FOXPLUG_AGENT_KEY",
+      "sensitive": true
+    }
+  ]
+}

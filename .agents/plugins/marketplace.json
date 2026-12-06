@@ -1,0 +1,128 @@
+{
+  "name": "fox-plugins",
+  "interface": {
+    "displayName": "Fox family plugins"
+  },
+  "plugins": [
+    {
+      "name": "foxapis-vendor-vetting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foxapis-vendor-vetting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-nonprofit-and-contractor-vetting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foxapis-nonprofit-and-contractor-vetting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-people-and-investor-vetting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foxapis-people-and-investor-vetting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-funding-and-layoffs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foxapis-funding-and-layoffs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-developer-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foxapis-developer-tools"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer workflow"
+    },
+    {
+      "name": "mentionfox-research",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mentionfox-research"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "counterparty-check",
+      "source": {
+        "source": "local",
+        "path": "./plugins/counterparty-check"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxplug-changelog",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foxplug-changelog"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer workflow"
+    },
+    {
+      "name": "getfoxchat-site-chat",
+      "source": {
+        "source": "local",
+        "path": "./plugins/getfoxchat-site-chat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer workflow"
+    },
+    {
+      "name": "fox-family",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fox-family"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research and due diligence"
+    }
+  ]
+}
