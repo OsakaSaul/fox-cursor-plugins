@@ -1,0 +1,241 @@
+{
+  "name": "fox-family",
+  "owner": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com"
+  },
+  "metadata": {
+    "description": "Checks on vendors, nonprofits, contractors, people and investors, cited research, a changelog drafter and a site chat installer. Free tools need no key."
+  },
+  "plugins": [
+    {
+      "name": "foxapis-vendor-vetting",
+      "source": "plugins/foxapis-vendor-vetting",
+      "description": "Check a vendor before you pay an invoice or depend on its service: dated public records (layoff notices, last Form D, executive departures, acquisition filing, changelog silence), each with its link. No score, no verdict.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "vendor-risk",
+        "invoice",
+        "due-diligence",
+        "public-records",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-nonprofit-and-contractor-vetting",
+      "source": "plugins/foxapis-nonprofit-and-contractor-vetting",
+      "description": "Check a US nonprofit before you donate or partner, and a US federal contractor before you bid, team or buy: status, filed figures, awards and flags, every fact with its record link.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "nonprofit",
+        "federal-contractor",
+        "due-diligence",
+        "public-records",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-people-and-investor-vetting",
+      "source": "plugins/foxapis-people-and-investor-vetting",
+      "description": "Check a bio's claims against public registers, an investor's filings before you take money, or a creator's public reach before you sponsor. Sign-in server; every fact with its record link.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "due-diligence",
+        "investor",
+        "claims-check",
+        "public-records",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-funding-and-layoffs",
+      "source": "plugins/foxapis-funding-and-layoffs",
+      "description": "Find companies that just filed a private raise (Form D), state layoff notices, and leadership changes at listed companies: prospecting and due diligence lists, each row with its date and link.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "form-d",
+        "layoffs",
+        "executive-changes",
+        "prospecting",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxapis-developer-tools",
+      "source": "plugins/foxapis-developer-tools",
+      "description": "Check a dependency before you adopt it: when a developer tool last shipped, a repository's release cadence and gaps, a model's licence and last update. Dated, with links.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "dependencies",
+        "releases",
+        "still-shipping",
+        "developer-tools",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Developer workflow"
+    },
+    {
+      "name": "mentionfox-research",
+      "source": "plugins/mentionfox-research",
+      "description": "Cited research on people and companies from your editor: one-page briefs, credential checks, buyers with a filed reason to buy, and mention scans. Every claim has its source. Sign in to MentionFox.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://mentionfox.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "research",
+        "due-diligence",
+        "sales",
+        "mentions",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "counterparty-check",
+      "source": "plugins/counterparty-check",
+      "description": "Before you pay or partner with a business: see the public records filed under its name, each with its link. No score, no verdict, and a search that did not run says not checked. Free tools, no key. Open source.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "counterparty",
+        "invoice",
+        "public-records",
+        "open-source",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    },
+    {
+      "name": "foxplug-changelog",
+      "source": "plugins/foxplug-changelog",
+      "description": "Turn what you ship into drafts: record a work session, list your drafts, and draft changelog entries from commits. Everything is a draft until you approve it; nothing posts by itself. Needs a FoxPlug agent key.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxplug.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "changelog",
+        "release-notes",
+        "build-in-public",
+        "drafts",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Developer workflow"
+    },
+    {
+      "name": "getfoxchat-site-chat",
+      "source": "plugins/getfoxchat-site-chat",
+      "description": "Add the GetFoxChat chat to a website: it reads the site's own pages and answers visitor questions with the source attached. This plugin guides the install; no keys, no MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://getfoxchat.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "chat",
+        "website",
+        "install",
+        "widget"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Developer workflow"
+    },
+    {
+      "name": "fox-family",
+      "source": "plugins/fox-family",
+      "description": "The best checks from the Fox family in one install: a business name, a vendor, a nonprofit, a bio's claims and a meeting brief, each with dated records and links. Free tools need no key. No score, no verdict.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+        "email": "hello@foxapis.com",
+        "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+      },
+      "homepage": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing",
+      "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+      "license": "MIT",
+      "keywords": [
+        "fox-family",
+        "due-diligence",
+        "public-records",
+        "research",
+        "mcp"
+      ],
+      "logo": "assets/logo.png",
+      "category": "Research and due diligence"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "foxapis-connect": {
+      "url": "https://foxapis.com/mcp/connect"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "getfoxchat-site-chat",
+  "description": "Add the GetFoxChat chat to a website: it reads the site's own pages and answers visitor questions with the source attached. This plugin guides the install; no keys, no MCP server.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+  },
+  "homepage": "https://getfoxchat.com/?utm_source=cursor_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "chat",
+    "website",
+    "install",
+    "widget"
+  ],
+  "logo": "assets/logo.png"
+}

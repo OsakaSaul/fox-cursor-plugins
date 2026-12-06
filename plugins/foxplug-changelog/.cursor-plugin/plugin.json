@@ -1,0 +1,34 @@
+{
+  "name": "foxplug-changelog",
+  "description": "Turn what you ship into drafts: record a work session, list your drafts, and draft changelog entries from commits. Everything is a draft until you approve it; nothing posts by itself. Needs a FoxPlug agent key.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fox family (FoxAPIs, MentionFox, FoxPlug, GetFoxChat)",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?utm_source=cursor_marketplace&utm_medium=listing"
+  },
+  "homepage": "https://foxplug.com/?utm_source=cursor_marketplace&utm_medium=listing",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "build-in-public",
+    "drafts",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "FOXPLUG_AGENT_KEY": {
+        "type": "string",
+        "title": "FoxPlug agent key",
+        "description": "Starts with fpk_. Make one in FoxPlug: Settings, Your code, Make an agent key. It is shown once."
+      }
+    },
+    "required": [
+      "FOXPLUG_AGENT_KEY"
+    ]
+  }
+}
